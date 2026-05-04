@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "player_tracker:player_compass"
+    },
+    {
+      "item": "minecraft:lodestone"
+    }
+  ],
+  "result": {
+    "id": "player_tracker:permanent_player_compass",
+    "count": 1
+  }
+}

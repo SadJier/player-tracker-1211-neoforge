@@ -1,0 +1,13 @@
+{
+  "config.player_tracker.mark_duration_seconds": "Mark duration (seconds)",
+  "config.player_tracker.nt_sync_interval_ticks": "Tracking refresh interval on navigation table (ticks)",
+  "item.player_tracker.player_compass_base": "Player tracking compass",
+  "item.player_tracker.permanent_player_compass_base": "Permanent player tracking compass",
+  "item.player_tracker.player_compass": "Compass pointing to %s",
+  "item.player_tracker.permanent_player_compass": "Permanent compass pointing to %s",
+  "item.player_tracker.invalid_player_compass": "Invalid compass pointing to %s",
+  "message.player_tracker.mark_success": "Marked player: %s",
+  "message.player_tracker.marking": "%sMarking player%s",
+  "message.player_tracker.command_given": "Gave %s a player compass for %s",
+  "message.player_tracker.command_given_permanent": "Gave %s a permanent player compass for %s"
+}

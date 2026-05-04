@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "player_tracker:player_compass",
+    "player_tracker:permanent_player_compass"
+  ]
+}

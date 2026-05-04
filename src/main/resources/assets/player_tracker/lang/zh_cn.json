@@ -1,0 +1,13 @@
+{
+  "config.player_tracker.mark_duration_seconds": "标记耗时(秒)",
+  "config.player_tracker.nt_sync_interval_ticks": "机械动力导航台同步间隔(游戏刻)",
+  "item.player_tracker.player_compass_base": "玩家追踪指针",
+  "item.player_tracker.permanent_player_compass_base": "永久玩家追踪指针",
+  "item.player_tracker.player_compass": "指向%s的指南针",
+  "item.player_tracker.permanent_player_compass": "指向%s的永久指南针",
+  "item.player_tracker.invalid_player_compass": "已失效的指向%s的指南针",
+  "message.player_tracker.mark_success": "已成功标记玩家: %s",
+  "message.player_tracker.marking": "%s正在标记玩家%s",
+  "message.player_tracker.command_given": "已给予%s一个指向%s的指南针",
+  "message.player_tracker.command_given_permanent": "已给予%s一个指向%s的永久指南针"
+}
